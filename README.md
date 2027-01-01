@@ -3,9 +3,9 @@
 An animated cosmic wallpaper for Windows, featuring golden orbits,
 shooting stars, floating dust, and an interactive star pointer.
 
-## Desktop Preview
+## ✨ Live Preview
 
-![Celestium Desktop wallpaper preview](celestium-preview.png)
+![Celestium Desktop animation](celestium-demo.gif)
 
 ## Features
 
